@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rheinblick Hausverwaltung</title>
+<meta name="description" content="Rheinblick Hausverwaltung: Verwaltung von Eigentümergemeinschaften, Mietshäusern und Eigentumswohnungen am Rhein.">
+<link rel="icon" href="../favicon.svg">
+<link rel="preload" href="../fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="top">
+  <nav aria-label="Leistungen"><a href="#gemeinschaft">Gemeinschaften</a><a href="#mietshaus">Mietshäuser</a><a href="#wohnung">Wohnungen</a></nav>
+  <a class="logo" href="./" aria-label="Rheinblick Hausverwaltung, Startseite"><svg viewBox="0 0 1230 324" fill="currentColor"><use href="../logo.svg#full"/></svg></a>
+  <nav aria-label="Service"><a href="#wechsel">Verwalterwechsel</a><a href="#kontakt">Kontakt</a><details class="mnu"><summary>Menü</summary><div><a href="#gemeinschaft">Eigentümergemeinschaften</a><a href="#mietshaus">Mietshäuser</a><a href="#wohnung">Einzelne Wohnungen</a><a href="#wechsel">Verwalterwechsel</a><a href="#kontakt">Kontakt</a></div></details></nav>
+</header>
+
+<main id="inhalt">
+<section class="cover">
+  <h1>Ein Haus besteht aus Dingen, die <em>jeden Tag</em> funktionieren müssen.</h1>
+  <div class="strip" id="strip" role="list" aria-label="Acht Gegenstände aus einem Haus"></div>
+  <div class="hint"><button id="sl" aria-label="Zurückblättern"><svg viewBox="0 0 28 12"><path d="M7 1L2 6l5 5M2 6h25"/></svg></button><p>Acht Gegenstände, acht Aufgaben. Ziehen und antippen.</p><button id="sr" aria-label="Weiterblättern"><svg viewBox="0 0 28 12"><path d="M21 1l5 5-5 5M26 6H1"/></svg></button></div>
+</section>
+
+<section class="say">
+  <p>Hausverwaltung klingt nach Papier. Tatsächlich geht es um Treppenlicht, Heizungsventile und den richtigen Schlüssel zur richtigen Zeit. <em>Rheinblick</em> kümmert sich um beides, für Wohnhäuser am Rhein.</p>
+</section>
+
+<section class="room navy" id="gemeinschaft">
+  <img src="../img/handlauf.webp" alt="Abgeschnittenes Ende eines alten Eichenhandlaufs mit geschnitzter Schnecke" loading="lazy">
+  <div>
+    <h2>Für Eigentümer&shy;gemeinschaften</h2>
+    <p>Ein Handlauf gehört allen, die ihn benutzen. Genau deshalb braucht er jemanden, der hinsieht, wenn er wackelt. Wir bereiten Ihre Versammlung vor, führen aus, was beschlossen wurde, und legen über jeden Euro der Gemeinschaft Rechnung.</p>
+    <ul><li>Eigentümerversammlung, Protokoll, Beschluss-Sammlung</li><li>Wirtschaftsplan und Jahresabrechnung</li><li>Erhaltungsmaßnahmen am Gemeinschaftseigentum</li></ul>
+    <a href="#kontakt" data-topic="Eigentümergemeinschaft">Angebot für Ihre Gemeinschaft anfragen</a>
+  </div>
+</section>
+
+<section class="room blue" id="mietshaus">
+  <img src="../img/klingel.webp" alt="Altes Klingelschild aus Messing mit vier Porzellanknöpfen" loading="lazy">
+  <div>
+    <h2>Für Mietshäuser</h2>
+    <p>Hinter jedem Klingelschild wohnt jemand mit eigenen Fragen. Wir beantworten sie, damit sie nicht bei Ihnen landen. Und wenn ein Schild leer wird, kümmern wir uns darum, dass wieder ein Name darauf kommt.</p>
+    <ul><li>Mietverträge, Übergaben, Mieterwechsel</li><li>Mieteingang und Betriebskostenabrechnung</li><li>Instandhaltung und Koordination der Handwerker</li></ul>
+    <a href="#kontakt" data-topic="Mietshaus">Über Ihr Mietshaus sprechen</a>
+  </div>
+</section>
+
+<section class="room red" id="wohnung">
+  <img src="../img/schluessel.webp" alt="Schlüsselbund mit alten Bartschlüsseln und neuen Zylinderschlüsseln" loading="lazy">
+  <div>
+    <h2>Für einzelne Wohnungen</h2>
+    <p>Wer eine Wohnung vermietet, gibt den Schlüssel aus der Hand. Die Verantwortung bleibt. Wir vertreten Sie gegenüber Ihren Mietern und stimmen uns mit der Verwaltung der Gemeinschaft ab.</p>
+    <ul><li>Verwaltung des Sondereigentums</li><li>Ansprechpartner für Ihre Mieter</li><li>Abrechnung passend zur Jahresabrechnung der WEG</li></ul>
+    <a href="#kontakt" data-topic="Wohnung">Ihre Wohnung in gute Hände geben</a>
+  </div>
+</section>
+
+<section class="handover" id="wechsel">
+  <div class="intro"><h2>Was bei einem Verwalterwechsel mitkommt</h2><p>Haken Sie ab, was bei Ihnen schon griffbereit liegt. Was fehlt, fordern wir bei der bisherigen Verwaltung an.</p></div>
+  <form id="liste">
+    <fieldset><legend class="vh">Unterlagen</legend>
+    <label><input type="checkbox"><span>Teilungserklärung mit Gemeinschaftsordnung</span></label>
+    <label><input type="checkbox"><span>Beschluss-Sammlung und Protokolle</span></label>
+    <label><input type="checkbox"><span>Letzte Jahresabrechnung</span></label>
+    <label><input type="checkbox"><span>Aktueller Wirtschaftsplan</span></label>
+    <label><input type="checkbox"><span>Verträge mit Dienstleistern und Versorgern</span></label>
+    <label><input type="checkbox"><span>Versicherungspolicen</span></label>
+    <label><input type="checkbox"><span>Pläne und technische Unterlagen</span></label>
+    <label><input type="checkbox"><span>Schlüssel und Schließplan</span></label>
+    </fieldset>
+  </form>
+  <p class="result"><output id="stand">Noch nichts abgehakt. Auch das ist ein guter Anfang.</output></p>
+</section>
+
+<section class="bell" id="kontakt">
+  <img src="../img/glocke.webp" alt="Kleine Messingglocke mit Holzgriff" loading="lazy">
+  <div>
+    <h2>Läuten Sie bei uns.</h2>
+    <p>Am einfachsten schriftlich: Ein paar Sätze zu Ihrem Haus genügen für den Anfang.</p>
+    <form data-demo>
+      <label><span>Name</span><input required autocomplete="name"></label>
+      <label><span>E-Mail oder Telefon</span><input required></label>
+      <label class="w"><span>Worum geht es?</span><textarea id="msg" rows="3"></textarea></label>
+      <button>Nachricht senden</button>
+      <p data-status tabindex="-1" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <a class="logo" href="./" aria-label="Rheinblick Hausverwaltung, Startseite"><svg viewBox="0 0 1230 324" fill="currentColor"><use href="../logo.svg#full"/></svg></a>
+  <p>Anschrift, Telefon und Sprechzeiten werden vor Veröffentlichung ergänzt.</p>
+  <nav aria-label="Rechtliches"><a href="#kontakt" data-topic="Schaden im Haus">Schaden melden</a><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+</footer>
+
+<dialog id="tafel" aria-labelledby="t-name">
+  <button class="close" aria-label="Schließen">Schließen</button>
+  <figure><img id="t-img" alt=""></figure>
+  <div class="txt">
+    <p class="nr" id="t-nr"></p>
+    <h2 id="t-name"></h2>
+    <p id="t-text"></p>
+    <dl><dt>Unsere Aufgabe</dt><dd id="t-job"></dd></dl>
+    <div class="pn"><button id="prev">Zurück</button><button id="next">Weiter</button></div>
+  </div>
+</dialog>
+<script src="../form.js" defer></script><script src="main.js" defer></script>
+</body></html>

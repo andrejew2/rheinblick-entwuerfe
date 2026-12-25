@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rheinblick Hausverwaltung</title>
+<meta name="description" content="Rheinblick Hausverwaltung: Verwaltung von Eigentümergemeinschaften, Mietshäusern und Eigentumswohnungen am Rhein.">
+<link rel="icon" href="../favicon.svg">
+<link rel="preload" href="../fonts/hedvig.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+
+<section class="hero" id="hero" aria-label="Der Blick auf den Rhein im Tagesverlauf">
+  <div class="view" aria-hidden="true">
+    <img data-k="nacht" src="../img/rhein-nacht.webp" alt="">
+    <img data-k="morgen" src="../img/rhein-morgen.webp" alt="">
+    <img data-k="mittag" src="../img/rhein-mittag.webp" alt="" fetchpriority="high">
+    <img data-k="abend" src="../img/rhein-abend.webp" alt="">
+  </div>
+  <header class="top">
+    <a class="logo" href="#hero" aria-label="Rheinblick Hausverwaltung, Startseite"><svg viewBox="0 0 1230 324" fill="currentColor"><use href="../logo.svg#full"/></svg></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#jahr">Das Jahr am Haus</a>
+      <a href="#wechsel">Verwalterwechsel</a>
+      <a class="cta" href="#kontakt">Kontakt</a>
+    </nav>
+    <button class="burger" aria-expanded="false" aria-controls="menu">Menü</button>
+  </header>
+  <h1>Den Blick haben Sie.<br>Ums Haus kümmern <span class="nb">wir uns.</span></h1>
+</section>
+<div class="menu" id="menu" hidden>
+  <a href="#leistungen">Leistungen</a><a href="#jahr">Das Jahr am Haus</a><a href="#wechsel">Verwalterwechsel</a><a href="#kontakt">Kontakt</a>
+</div>
+
+<div class="day">
+  <p class="moment"><output id="uhr" for="zeit">10:00</output><span id="satz">Vormittag. Der Lastkahn zieht vorbei, im Hof wird gefegt.</span></p>
+  <div class="scrub">
+    <label class="vh" for="zeit">Tageszeit des Ausblicks</label>
+    <input type="range" id="zeit" min="0" max="1439" step="5" value="600">
+    <div class="ticks">
+      <button data-t="420">Morgen</button><button data-t="720">Mittag</button><button data-t="1125">Abend</button><button data-t="1420">Nacht</button>
+    </div>
+  </div>
+</div>
+
+<main id="inhalt">
+<section class="intro">
+  <p class="lead">Ein Haus am Fluss steht nie still. Es wird bewohnt, beheizt, abgerechnet, repariert und gelegentlich auch diskutiert.</p>
+  <div class="side">
+    <p>Rheinblick verwaltet Wohnhäuser am Rhein, für Eigentümergemeinschaften und für private Vermieter. Wir halten Technik, Zahlen und Menschen zusammen, damit das Haus für Sie vor allem eines bleibt: ein guter Ort zum Wohnen.</p>
+    <a class="link" href="#kontakt">Erzählen Sie uns von Ihrem Haus</a>
+  </div>
+</section>
+
+<section class="serv" id="leistungen">
+  <h2>Was wir verwalten</h2>
+  <div class="frame" aria-hidden="true">
+    <img class="on" src="../img/treppe.webp" alt="" loading="lazy"><img src="../img/fassade.webp" alt="" loading="lazy"><img src="../img/zimmer.webp" alt="" loading="lazy">
+  </div>
+  <div class="list">
+    <article class="on">
+      <h3><button aria-expanded="true" aria-controls="s1">Eigentümer&shy;gemeinschaften</button></h3>
+      <div class="body" id="s1"><div>
+        <img class="mini" src="../img/treppe.webp" alt="Geschwungene Treppe mit Holzhandlauf in einem Altbau" loading="lazy">
+        <p>Das Treppenhaus gehört allen. Damit daraus kein Niemandsland wird, bereiten wir Versammlungen vor, setzen Beschlüsse um und behalten Zustand und Rücklage des Hauses im Auge.</p>
+        <ul><li>Eigentümerversammlung und Beschlüsse</li><li>Wirtschaftsplan und Jahresabrechnung</li><li>Erhaltung des Gemeinschaftseigentums</li></ul>
+      </div></div>
+    </article>
+    <article>
+      <h3><button aria-expanded="false" aria-controls="s2">Mietshäuser</button></h3>
+      <div class="body" id="s2"><div>
+        <img class="mini" src="../img/fassade.webp" alt="Häuserzeile aus verschiedenen Jahrzehnten an einer gepflasterten Uferstraße" loading="lazy">
+        <p>Sie besitzen das Haus, wir übernehmen den Alltag darin. Vom Mietvertrag bis zur Schlüsselrückgabe, von der Betriebskostenabrechnung bis zum tropfenden Fallrohr.</p>
+        <ul><li>Mietverhältnisse und Mieterwechsel</li><li>Mieteingang und Betriebskosten</li><li>Instandhaltung und Handwerker</li></ul>
+      </div></div>
+    </article>
+    <article>
+      <h3><button aria-expanded="false" aria-controls="s3">Einzelne Wohnungen</button></h3>
+      <div class="body" id="s3"><div>
+        <img class="mini" src="../img/zimmer.webp" alt="Altbauzimmer mit geöffnetem Fenster zum Fluss" loading="lazy">
+        <p>Eine vermietete Eigentumswohnung macht selten viel Arbeit, aber oft im falschen Moment. Wir kümmern uns um Ihre Mieter und um alles, was mit der Gemeinschaft abzustimmen ist.</p>
+        <ul><li>Verwaltung des Sondereigentums</li><li>Ansprechpartner für Ihre Mieter</li><li>Abstimmung mit der WEG-Verwaltung</li></ul>
+      </div></div>
+    </article>
+  </div>
+</section>
+
+<section class="year" id="jahr">
+  <div class="head"><h2>Das Jahr am Haus</h2><p>Vieles an der Hausverwaltung sieht man nicht. Es kehrt aber so verlässlich wieder wie die Schiffe vor dem Fenster.</p></div>
+  <svg class="river" viewBox="0 0 1600 330" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0C170 6 250 90 380 176 560 292 900 318 1600 176 1120 372 620 352 330 226 190 164 120 40 0 40Z"/></svg>
+  <ol>
+    <li><h3>Winter</h3><p>Die Heizung muss laufen, die Wege müssen frei sein. Im Büro werden die Belege des alten Jahres geordnet.</p></li>
+    <li><h3>Frühjahr</h3><p>Rundgang nach dem Frost: Dach, Fassade, Keller, Hof. Die Jahresabrechnung nimmt Form an.</p></li>
+    <li><h3>Sommer</h3><p>Zeit für Gerüste und für Entscheidungen. Die Eigentümer versammeln sich, Beschlüsse werden zu Aufträgen.</p></li>
+    <li><h3>Herbst</h3><p>Laub aus den Rinnen, Wartung der Heizung, Wirtschaftsplan für das kommende Jahr.</p></li>
+  </ol>
+</section>
+
+<section class="move" id="wechsel">
+  <div class="stick"><h2>Den Verwalter wechseln ist einfacher, als viele denken.</h2><p>So läuft es bei einer Eigentümergemeinschaft in der Regel ab.</p></div>
+  <ol>
+    <li><h3>Kennenlernen</h3><p>Sie erzählen vom Haus, wir stellen Fragen. Danach wissen beide Seiten, ob es passt.</p></li>
+    <li><h3>Angebot</h3><p>Sie erhalten ein schriftliches Angebot, das Sie dem Beirat und den Miteigentümern vorlegen können.</p></li>
+    <li><h3>Beschluss</h3><p>Die Eigentümerversammlung beruft den bisherigen Verwalter ab und bestellt den neuen. Dafür genügt die einfache Mehrheit.</p></li>
+    <li><h3>Übergabe</h3><p>Unterlagen, Konten, Verträge und Schlüssel gehen über. Offene Punkte werden notiert, bevor sie verloren gehen.</p></li>
+  </ol>
+</section>
+
+<section class="contact" id="kontakt">
+  <img src="../img/rhein-nacht.webp" alt="Der Rhein bei Nacht, ein Fenster im Haus ist erleuchtet" loading="lazy">
+  <div class="panel">
+    <h2>Wie sieht es bei Ihnen aus?</h2>
+    <form data-demo>
+      <fieldset class="seg"><legend>Es geht um</legend>
+        <label><input type="radio" name="a" checked><span>eine Gemeinschaft</span></label><label><input type="radio" name="a"><span>ein Mietshaus</span></label><label><input type="radio" name="a"><span>eine Wohnung</span></label><label><input type="radio" name="a"><span>einen Schaden</span></label>
+      </fieldset>
+      <label class="f"><span>Name</span><input required autocomplete="name"></label>
+      <label class="f"><span>E-Mail oder Telefon</span><input required></label>
+      <label class="f"><span>Ihr Haus in zwei Sätzen</span><textarea rows="3" placeholder="Zum Beispiel: Acht Wohnungen, Baujahr 1928, das Dach macht Sorgen."></textarea></label>
+      <button class="send">Nachricht senden</button>
+      <p class="status" data-status tabindex="-1" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <a class="logo" href="#hero" aria-label="Nach oben"><svg viewBox="0 0 1230 324" fill="currentColor"><use href="../logo.svg#full"/></svg></a>
+  <p>Anschrift, Telefon und Sprechzeiten<br>werden vor Veröffentlichung ergänzt.</p>
+  <nav aria-label="Rechtliches"><a href="#kontakt">Schaden melden</a><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+</footer>
+<script src="../form.js" defer></script>
+<script src="main.js" defer></script>
+</body></html>

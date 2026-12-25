@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rheinblick Hausverwaltung</title>
+<meta name="description" content="Rheinblick Hausverwaltung erklärt und erledigt Hausverwaltung in klaren Worten, für Eigentümer, Vermieter und Mieter.">
+<link rel="icon" href="../favicon.svg">
+<link rel="preload" href="../fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-role="weg">
+<a class="skip" href="#card">Zum Inhalt</a>
+<header>
+  <a class="logo" href="./" aria-label="Rheinblick Hausverwaltung, Startseite"><svg viewBox="0 0 1230 324" fill="currentColor"><use href="../logo.svg#full"/></svg></a>
+  <nav aria-label="Hauptnavigation"><a href="#tun">Was wir tun</a><a href="#wort">Wörterbuch</a><a href="#satz">Schreiben</a></nav>
+</header>
+<div class="tabs" role="tablist" aria-label="Wer sind Sie?">
+  <button role="tab" id="tab-weg" data-r="weg" aria-controls="card"><span class="l">Uns gehört das Haus gemeinsam</span><span class="s">Gemeinschaft</span></button>
+  <button role="tab" id="tab-ver" data-r="ver" aria-controls="card"><span class="l">Ich vermiete</span><span class="s">Vermieten</span></button>
+  <button role="tab" id="tab-mie" data-r="mie" aria-controls="card"><span class="l">Ich wohne zur Miete</span><span class="s">Mieten</span></button>
+</div>
+<main id="card" role="tabpanel" tabindex="-1">
+  <section class="hero">
+    <h1 id="h"></h1>
+    <div class="sub"><p id="sub"></p><a href="#satz" id="cta"></a></div>
+  </section>
+  <section class="tun" id="tun"><h2 id="tunh"></h2><div id="list"></div></section>
+  <section class="wort" id="wort">
+    <div class="wh"><h2>Verwalterdeutsch, übersetzt</h2></div>
+    <dl id="dict"></dl>
+  </section>
+  <section class="satz" id="satz">
+    <h2 class="vh">Nachricht schreiben</h2>
+    <form data-demo>
+      <p class="note" id="note"></p>
+      <p class="mad" id="mad"></p>
+      <button>Abschicken</button>
+      <p class="note" data-status tabindex="-1" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer>
+  <a class="logo" href="./" aria-label="Startseite"><svg viewBox="0 0 1230 324" fill="currentColor"><use href="../logo.svg#full"/></svg></a>
+  <p>Anschrift, Telefon und Sprechzeiten werden vor Veröffentlichung ergänzt.</p>
+  <nav aria-label="Rechtliches"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+</footer>
+<script src="../form.js" defer></script><script src="main.js" defer></script>
+</body></html>

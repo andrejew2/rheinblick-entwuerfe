@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rheinblick Hausverwaltung</title>
+<meta name="description" content="Rheinblick Hausverwaltung: Was in einem Haus am Rhein zu tun ist und wer es übernimmt.">
+<link rel="icon" href="../favicon.svg">
+<link rel="preload" href="../fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#rundgang">Zum Inhalt</a>
+<header class="top">
+  <a class="logo" href="./" aria-label="Rheinblick Hausverwaltung, Startseite"><svg viewBox="0 0 1230 324" fill="currentColor"><use href="../logo.svg#full"/></svg></a>
+  <nav aria-label="Hauptnavigation"><a href="#eigentum">Wem gehört was?</a><a href="#leistungen">Leistungen</a><a class="cta" href="#kontakt">Kontakt</a><details class="mnu"><summary>Menü</summary><div><a href="#rundgang">Rundgang durchs Haus</a><a href="#eigentum">Wem gehört was?</a><a href="#leistungen">Leistungen</a><a href="#kontakt">Kontakt</a></div></details></nav>
+</header>
+<main>
+<div class="tour" id="rundgang">
+  <div class="stage"><svg id="cam" role="img" aria-label="Gezeichneter Schnitt durch ein Mietshaus am Rhein, vom Dach bis zum Heizungskeller"></svg><div id="pins"></div></div>
+  <div class="steps">
+    <section class="step first" data-s="all"><h1>Ein Haus macht viel&nbsp;Arbeit. <span class="nl">Wir machen&nbsp;sie.</span></h1><p>Rheinblick verwaltet Wohnhäuser am Rhein. Scrollen Sie vom Dach bis in den Keller<span class="dt"> oder tippen Sie auf eine Stelle im Haus</span>.</p></section>
+    <section class="step" id="dach" data-s="dach"><div class="card"><h2>Dach</h2><p>Wind, Regen und jeder einzelne Winter. Wir lassen prüfen, was von unten niemand sieht, und bereiten größere Arbeiten so vor, dass die Eigentümer in Ruhe entscheiden können.</p><p class="does">Begehung, Angebote, Bauablauf, Rücklage</p></div></section>
+    <section class="step" id="treppe" data-s="treppe"><div class="card"><h2>Treppenhaus</h2><p>Hier begegnen sich alle, und hier zeigt sich, ob sich jemand kümmert. Licht, Sauberkeit, Geländer, freie Wege.</p><p class="does">Reinigung, Beleuchtung, Verkehrssicherheit, Hausordnung</p></div></section>
+    <section class="step" id="wohnung" data-s="wohnung"><div class="card"><h2>Wohnung</h2><p>Für Vermieter kümmern wir uns auch um das, was hinter der Wohnungstür liegt: vom Mietvertrag über den tropfenden Hahn bis zur Übergabe.</p><p class="does">Mietverträge, Mieterwechsel, Reparaturen</p></div></section>
+    <section class="step" id="papier" data-s="papier"><div class="card"><h2>Papierkram</h2><p>Jede Rechnung im Haus landet irgendwann in einer Abrechnung. Wir sortieren, buchen und verteilen, und wir erklären das Ergebnis auch.</p><p class="does">Wirtschaftsplan, Jahresabrechnung, Betriebskosten</p></div></section>
+    <section class="step" id="flur" data-s="flur"><div class="card"><h2>Hausflur</h2><p>Briefkästen, Klingelschilder, der Aushang. Wer etwas wissen will, soll wissen, wen man fragt. Und wer etwas meldet, soll eine Antwort bekommen.</p><p class="does">Ansprechpartner, Schadensmeldung, Eigentümerversammlung</p></div></section>
+    <section class="step" id="keller" data-s="keller"><div class="card"><h2>Heizungskeller</h2><p>Von hier aus führt ein Rohr zu jedem Heizkörper im Haus. Wartung im Herbst ist langweilig. Kein warmes Wasser im Januar ist es nicht.</p><p class="does">Wartung, Ablesung, Störungen, Energieversorger</p></div></section>
+  </div>
+</div>
+
+<section class="own" id="eigentum">
+  <div class="ot">
+    <h2>Wem gehört was?</h2>
+    <p>Eine Frage, die in jeder Eigentümergemeinschaft irgendwann kommt. Schalten Sie um und sehen Sie selbst.</p>
+    <div class="sw" role="group" aria-label="Eigentum anzeigen"><button data-m="g" aria-pressed="true">Allen gemeinsam</button><button data-m="s" aria-pressed="false">Mir allein</button></div>
+    <div id="otext" aria-live="polite"></div>
+    <p class="law">Vereinfacht dargestellt. Im Einzelfall gilt Ihre Teilungserklärung.</p>
+  </div>
+  <svg id="ownsvg" viewBox="340 110 920 970" role="img" aria-label="Hausschnitt mit hervorgehobenem Eigentum"></svg>
+</section>
+
+<section class="who" id="leistungen">
+  <h2>Ein Haus, drei Arten zu verwalten</h2>
+  <div>
+    <article><svg viewBox="345 110 910 962" aria-hidden="true" data-mini="weg"></svg><h3>Das gemeinsame Haus</h3><p>WEG-Verwaltung für Eigentümergemeinschaften. Alles, was allen gehört, und alles, worüber gemeinsam entschieden wird.</p></article>
+    <article><svg viewBox="345 110 910 962" aria-hidden="true" data-mini="miet"></svg><h3>Das ganze Haus</h3><p>Mietverwaltung für Eigentümer von Mietshäusern. Vom Dachziegel bis zum Mietvertrag in einer Hand.</p></article>
+    <article><svg viewBox="345 110 910 962" aria-hidden="true" data-mini="se"></svg><h3>Die eine Wohnung</h3><p>Sondereigentumsverwaltung für vermietete Eigentumswohnungen. Mit Blick auf Ihre Mieter und auf die Gemeinschaft.</p></article>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div><h2>Zeigen Sie uns Ihr Haus.</h2><p>Wo drückt es gerade? Wählen Sie eine Stelle, den Rest besprechen wir.</p></div>
+  <form data-demo>
+    <fieldset><legend class="vh">Stelle im Haus</legend>
+      <label><input type="radio" name="o"><span>Dach</span></label><label><input type="radio" name="o"><span>Treppenhaus</span></label><label><input type="radio" name="o"><span>Wohnung</span></label><label><input type="radio" name="o"><span>Papierkram</span></label><label><input type="radio" name="o"><span>Heizung</span></label><label><input type="radio" name="o" checked><span>Das ganze Haus</span></label>
+    </fieldset>
+    <label class="f"><span>Name</span><input required autocomplete="name"></label>
+    <label class="f"><span>E-Mail oder Telefon</span><input required></label>
+    <label class="f w"><span>Was sollten wir wissen?</span><textarea rows="3"></textarea></label>
+    <button>Nachricht senden</button><p data-status tabindex="-1" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><a class="logo" href="./" aria-label="Startseite"><svg viewBox="0 0 1230 324" fill="currentColor"><use href="../logo.svg#full"/></svg></a><p>Anschrift, Telefon und Sprechzeiten werden vor Veröffentlichung ergänzt.</p><nav aria-label="Rechtliches"><a href="#kontakt">Schaden melden</a><a href="#">Impressum</a><a href="#">Datenschutz</a></nav></footer>
+<script src="../form.js" defer></script><script src="house.js" defer></script><script src="main.js" defer></script>
+</body></html>
