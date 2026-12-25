@@ -78,3 +78,5 @@ tbody th{color:#4B627D;width:15%}thead td{border:0;width:15%}
 }
 @media (max-width:520px){.wall{grid-template-columns:1fr}.win{aspect-ratio:1/1.05}}
 .cards dt{color:#4B627D;margin-top:14px}.cards h3{font-size:1.5rem;font-weight:600}
+
+.head nav a{display:inline-block;padding:10px 0}#entscheidung{outline:0}

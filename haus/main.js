@@ -18,7 +18,7 @@ Object.keys(P).forEach(k=>{const b=document.createElement('button');b.textConten
 function place(){if(at!=='all')return;const b=now,W=stage.clientWidth;$$('button',pins).forEach(e=>{const [x,y]=P[e.dataset.k],s=W/b[2];e.style.left=(x-b[0])*s+'px';e.style.top=(y-b[1])*s+'px'})}
 const steps=$$('.step');
 function track(){const line=mq.matches?innerHeight*.66:innerHeight*.55;let k='all';steps.forEach(s=>{if(s.getBoundingClientRect().top<line)k=s.dataset.s});if(k!==at)go(k)}
-addEventListener('scroll',track,{passive:true});new ResizeObserver(()=>go(at,true)).observe(stage);go('all',true);track();
+addEventListener('scroll',track,{passive:true});new ResizeObserver(()=>stage.clientWidth&&go(at,true)).observe(stage);go('all',true);track();
 // Eigentum
 const O={g:['Dach, Fassade und tragende Wände','Treppenhaus, Hausflur, Keller','Heizungsanlage und Steigleitungen','Fenster und Wohnungstüren. Ja, auch Ihre.'],s:['Bodenbeläge, Tapeten und Innenputz','Innentüren und nicht tragende Wände','Einbauküche und Sanitärobjekte']};
 const own=$('#ownsvg');function mode(m){own.setAttribute('class',m);$('#otext').innerHTML='<ul>'+O[m].map(x=>`<li>${x}</li>`).join('')+'</ul>';$$('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m))}

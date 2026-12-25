@@ -32,7 +32,7 @@ function setFav(i){fav=i;store.set('fav',i<0?'':i);paint();$('#msg').textContent
 function text(){const n=$('#note').value.trim();return `Guten Tag,\n\nwir haben uns die vier Richtungen angesehen. Unser Favorit ist Entwurf ${fav+1}, „${D[fav].name}“.${n?`\n\nAnmerkungen:\n${n}`:''}\n\nViele Grüße`}
 const need=()=>{if(fav<0){$('#msg').textContent='Bitte wählen Sie zuerst einen der vier Entwürfe aus.';return true}};
 $('#send').onclick=()=>{if(need())return;location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Rheinblick Website: unser Favorit ist „'+D[fav].name+'“')}&body=${encodeURIComponent(text())}`;$('#msg').textContent='Ihr E-Mail-Programm sollte sich jetzt öffnen.'+(EMAIL?'':' Bitte tragen Sie unsere Adresse als Empfänger ein.')+' Falls nichts passiert, kopieren Sie den Text.'};
-$('#copy').onclick=async()=>{if(need())return;try{await navigator.clipboard.writeText(text());$('#msg').textContent='Text kopiert. Sie können ihn jetzt in jede Nachricht einfügen.'}catch{$('#msg').textContent='Kopieren wurde vom Browser blockiert. Bitte nutzen Sie den Versand per E-Mail.'}};
+$('#copy').onclick=async()=>{if(need())return;const old=()=>{const a=document.createElement('textarea');a.value=text();a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();$('#copy').focus();if(!ok)throw 0};try{try{await navigator.clipboard.writeText(text())}catch{old()}$('#msg').textContent='Text kopiert. Sie können ihn jetzt in jede Nachricht einfügen.'}catch{$('#msg').textContent='Kopieren wurde vom Browser blockiert. Bitte öffnen Sie den Text als E-Mail.'}};
 
 if(!EMAIL){$('#send').classList.remove('p');$('#send').textContent='Als E-Mail öffnen';$('#copy').classList.add('p');$('#copy').after($('#send'))}
 
@@ -40,8 +40,8 @@ if(!EMAIL){$('#send').classList.remove('p');$('#send').textContent='Als E-Mail �
 const stage=$('#stage'),frames=[];
 $('#tabs').innerHTML=D.map((d,i)=>`<button data-i="${i}" aria-label="Entwurf ${i+1}: ${d.name}"><i>${i+1}</i><span class="t">${d.name}</span></button>`).join('');
 $('#tabs').onclick=e=>{const b=e.target.closest('button');if(b)location.replace('#'+(+b.dataset.i+1))};
-function frame(i){if(!frames[i]){const f=document.createElement('iframe');f.title=D[i].name;f.src=D[i].dir+'/';f.addEventListener('load',()=>{try{f.contentWindow.addEventListener('keydown',keys);f.contentWindow.addEventListener('pointerdown',()=>idea(false))}catch{}});stage.append(f);frames[i]=f}return frames[i]}
-function layout(){stage.dataset.d=dev;const shown=dev==='two'?[cur,second]:[cur];shown.forEach(frame);
+function frame(i){if(!frames[i]){const f=document.createElement('iframe');f.title=D[i].name;f.src=D[i].dir+'/';f.addEventListener('load',()=>{try{f.contentWindow.addEventListener('keydown',keys);f.contentWindow.addEventListener('keydown',e=>e.key==='Escape'&&idea(false));f.contentWindow.addEventListener('pointerdown',()=>idea(false))}catch{}});stage.append(f);frames[i]=f}return frames[i]}
+function layout(){if(innerWidth<=1180)dev='desk';stage.dataset.d=dev;const shown=dev==='two'?[cur,second]:[cur];shown.forEach(frame);
  frames.forEach((f,i)=>{if(!f)return;const k=shown.indexOf(i);f.classList.toggle('on',k>=0);f.tabIndex=k>=0?0:-1;f.style.cssText='';
   if(dev==='two'&&k>=0){const g=8,w=(stage.clientWidth-g)/2,s=w/1360;f.style.cssText=`width:1360px;height:${stage.clientHeight/s}px;transform:translateX(${k*(w+g)}px) scale(${s})`}});
 }
@@ -63,6 +63,6 @@ addEventListener('keydown',keys);addEventListener('keydown',e=>e.key==='Escape'&
 function route(){const h=location.hash.slice(1),i=+h-1;
  if(D[i]){const was=$('#viewer').hidden;if(was)opener=i;if(i!==cur)second=cur;if(second===i)second=(i+1)%4;cur=i;$('#viewer').hidden=false;$('#overview').hidden=true;document.title=D[i].name+' | Rheinblick';idea(false);layout();paint();if(was)$('#viewer').focus({preventScroll:true})}
  else{const was=!$('#viewer').hidden;$('#viewer').hidden=true;$('#overview').hidden=false;document.title='Vier Richtungen für Rheinblick';paint();dispatchEvent(new Event('resize'));
-  if(was){const t=h&&h!=='uebersicht'&&document.getElementById(h);t?t.scrollIntoView({behavior:'instant'}):$$('#wall a')[opener??0].focus()}}
+  if(was){const t=h&&h!=='uebersicht'&&document.getElementById(h);t?(t.scrollIntoView({behavior:'instant'}),t.tabIndex=-1,t.focus({preventScroll:true})):$$('#wall a')[opener??0].focus()}}
 }
-addEventListener('hashchange',route);addEventListener('resize',()=>$('#viewer').hidden||layout());route();
+addEventListener('hashchange',route);addEventListener('resize',()=>{if(!$('#viewer').hidden){layout();paint()}});route();

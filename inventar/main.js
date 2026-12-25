@@ -25,4 +25,4 @@ strip.addEventListener('click',e=>{if(drag){e.stopPropagation();e.preventDefault
 // Übergabeliste
 const boxes=[...document.querySelectorAll('#liste input')];
 $('#liste').onchange=()=>{const n=boxes.filter(b=>b.checked).length;$('#stand').textContent=n===0?'Noch nichts abgehakt. Auch das ist ein guter Anfang.':n<4?`${n} von 8 liegen bereit. Für ein erstes Gespräch reicht das.`:n<8?`${n} von 8 liegen bereit. Damit lässt sich ein Angebot gut vorbereiten.`:'Alles beisammen. So gut vorbereitet beginnt kaum ein Wechsel.'};
-document.querySelectorAll('[data-topic]').forEach(a=>a.addEventListener('click',()=>{$('#msg').value=a.dataset.topic+': '}));
+document.querySelectorAll('[data-topic]').forEach(a=>a.addEventListener('click',()=>{const m=$('#msg'),p=a.dataset.topic+': ';if(!m.value.trim()||m.value===m.dataset.p)m.value=p;m.dataset.p=p}));
